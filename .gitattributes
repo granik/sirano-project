@@ -1,2 +1,2 @@
-*.js linguist-vendored
-*.twig linguist-vendored
+backend/**/*.js linguist-vendored
+backend/**/*.twig linguist-vendored

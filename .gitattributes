@@ -1,2 +1,2 @@
-*.js linguist-detectable=false
-*.twig linguist-detectable=false
+*.js linguist-vendored
+*.twig linguist-vendored
